@@ -2,14 +2,13 @@
 
 > **Creating the best open-source analytics platform**
 
-Welcome to **Sopho** — where we’re rethinking analytics from the ground up.  
-Our goal is to build a fast, flexible, and open-source analytics platform that empowers developers and organizations to **own their data**, **analyze with ease**, and **scale with confidence**.
+Welcome to **Sopho** — where we’re rethinking analytics from the ground up. Our goal is to build a single place for all sorts of analytics from dashboarding to running data pipelines, closely and securely integrated with AI under the ethos of open-source software.
 
 ---
 
 ## 🚀 What We’re Building
 
-- 📊 **Modern Analytics Platform** — simple to set up, powerful to use.  
+- 📊 **Modern Business Intelligence Platform** — simple, performant, secure and AI-native.
 - ⚙️ **Developer-First Architecture** — designed with clean APIs and modular components.
 - 🌍 **Open Source by Design** — transparency, collaboration, and community at the core.
 ---
@@ -28,8 +27,8 @@ We’re building this together — contributions, ideas, and feedback are all we
 ## 🫶 Join the Community
 
 Stay connected and help shape the future of open analytics:  
-- 💻 [GitHub Discussions](https://github.com/orgs/sopho-tech/discussions)
-- 🐦 [Twitter / X](https://twitter.com/) *(coming soon)*  
-- 💬 [Discord / Slack](#) *(coming soon)*  
+- 💻 [GitHub Discussions](https://github.com/sopho-tech/sopho/discussions)
+- 🐦 [Twitter / X](https://x.com/sopho_tech)
+- 💬 [Discord / Slack](https://discord.gg/CHZVaUHw)
 
 ---
